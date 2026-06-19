@@ -1,0 +1,24 @@
+{
+  "short_name": "Italiano",
+  "name": "Italiano - Italienisch Integrations-Quiz",
+  "description": "Italienisch A1 & A2 Lern- und Quiz-App für Deutschsprachige im Integrationskurs mit über 1000 Übungen.",
+  "start_url": "/",
+  "background_color": "#ffffff",
+  "theme_color": "#f97316",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}

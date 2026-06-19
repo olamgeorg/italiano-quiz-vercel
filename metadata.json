@@ -1,0 +1,6 @@
+{
+  "name": "Italiano",
+  "description": "Italienisch A1 & A2 Lern- und Quiz-App für Deutschsprachige im Integrationskurs mit über 1000 generierten Übungen pro Bereich.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
